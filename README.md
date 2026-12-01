@@ -4,7 +4,7 @@ Individual contribution of **Susan Bouwkamp** (Tilburg University) to the group 
 *Multilingual wellbeing avatar for international students*.
 
 ## What this is
-A prompt-engineered version of the open-source LLM **Qwen2.5-3B-Instruct** that acts as "Buddy", a wellbeing
+A prompt- and finetuned-engineered version of the open-source LLM **Qwen2.5-3B-Instruct** that acts as "Buddy", a wellbeing
 companion that:
 
 - replies in the student's own language;
@@ -28,8 +28,8 @@ and after fine-tuning, with the same prompts, so the effect of the extra trainin
 ## How to run
 Both notebooks run in [Google Colab](https://colab.research.google.com/): **Runtime → Change runtime type → T4 GPU**, then **Runtime → Run all**.
 
-1. `wellbeing_buddy.ipynb` (part 1, about 15 min): prompting only, compared with the plain model. Saves `results.csv`; the last cell is an interactive chat for the live demo.
-2. `buddy_finetuning.ipynb` (part 2, about 30 min): LoRA fine-tuning on ESConv, before/after comparison. Saves `results_finetuned.csv` and `training_loss.csv`.
+1. `wellbeing_buddy.ipynb` (part 1): prompting only, compared with the plain model. Saves `results.csv`; the last cell is an interactive chat for the live demo.
+2. `buddy_finetuning.ipynb` (part 2): LoRA fine-tuning on ESConv, before/after comparison. Saves `results_finetuned.csv` and `training_loss.csv`.
 
 ## Pipeline
 
